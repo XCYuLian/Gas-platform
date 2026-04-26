@@ -1,0 +1,43 @@
+<!-- ===========================================================
+     任务详情页 - 送气工视角
+     展示订单详情，提供接单/配送/完成的操作按钮
+     状态流转：待接单 → 配送中 → 已完成
+     =========================================================== -->
+
+<view class="page">
+  <!-- 订单信息卡片 -->
+  <view class="card">
+    <view class="card-title">订单信息</view>
+
+    <!-- 每行展示一个字段：标签 + 值 -->
+    <view class="info-row">
+      <text class="info-label">订单编号</text><text class="info-value">{{order.id}}</text>
+    </view>
+    <!-- 状态标签使用 orderStatusClass 动态控制颜色 -->
+    <view class="info-row">
+      <text class="info-label">当前状态</text>
+      <text class="status-tag status-{{orderStatusClass}}">{{order.status}}</text>
+    </view>
+    <view class="info-row"><text class="info-label">用户</text><text class="info-value">{{order.userName}}</text></view>
+    <view class="info-row"><text class="info-label">电话</text><text class="info-value">{{order.userPhone}}</text></view>
+    <view class="info-row"><text class="info-label">地址</text><text class="info-value" style="flex:1;text-align:right;">{{order.address}}</text></view>
+    <view class="info-row"><text class="info-label">气瓶</text><text class="info-value">{{order.cylinderCode}}</text></view>
+    <view class="info-row"><text class="info-label">下单时间</text><text class="info-value">{{order.createTime}}</text></view>
+    <!-- 已完成时显示完成时间 -->
+    <view class="info-row" wx:if="{{order.completeTime}}">
+      <text class="info-label">完成时间</text><text class="info-value">{{order.completeTime}}</text>
+    </view>
+  </view>
+
+  <!-- 操作按钮卡片：只有待接单或配送中的订单才显示 -->
+  <view class="card" wx:if="{{userInfo && (order.status === '待接单' || order.status === '配送中')}}">
+    <view class="card-title">操作</view>
+    <view class="btn-group">
+      <!-- 待接单状态：显示"接单"按钮 -->
+      <button class="btn-accept" wx:if="{{order.status === '待接单'}}" bindtap="handleAccept">接单</button>
+      <!-- 配送中状态：显示"配送中"和"送达"两个按钮 -->
+      <button class="btn-deliver" wx:if="{{order.status === '配送中'}}" bindtap="handleDeliver">确认配送中</button>
+      <button class="btn-complete" wx:if="{{order.status === '配送中'}}" bindtap="handleComplete">确认送达</button>
+    </view>
+  </view>
+</view>

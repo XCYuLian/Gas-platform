@@ -1,0 +1,271 @@
+/* ============================================================
+   登录页样式
+   关键设计：毛玻璃卡片、大圆角输入框、胶囊按钮、三卡片角色选择
+   配色方案：绿色系主色调 + 极浅灰蓝背景
+   ============================================================ */
+
+/* 页面容器：垂直居中 + 渐变背景 */
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 100rpx 32rpx 60rpx;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #E8F5E9 0%, #F9F9FB 100%);
+}
+
+/* 白色卡片：半透明毛玻璃效果 */
+.card {
+  width: 100%;
+  max-width: 620rpx;
+  background-color: rgba(255,255,255,0.85);
+  border-radius: 40rpx;
+  padding: 60rpx 48rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.05);
+}
+
+/* ===== 头部区域 ===== */
+.header {
+  text-align: center;
+  margin-bottom: 48rpx;
+}
+
+/* App Logo 图片 */
+.logo {
+  width: 120rpx;
+  height: 120rpx;
+  display: block;
+  margin: 0 auto 20rpx;
+}
+
+/* 主标题 */
+.title {
+  display: block;
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #1E2F3E;
+  margin-bottom: 8rpx;
+}
+
+/* 副标题 */
+.subtitle {
+  display: block;
+  font-size: 26rpx;
+  color: #8E9AAB;
+}
+
+/* ===== 表单项容器 ===== */
+.field {
+  margin-bottom: 36rpx;
+}
+
+/* 每个输入项上方的标签文字 */
+.label {
+  display: block;
+  font-size: 26rpx;
+  color: #4A5B6E;
+  margin-bottom: 14rpx;
+  font-weight: 500;
+}
+
+/* 通用输入框：大圆角、浅灰背景 */
+.input {
+  width: 100%;
+  height: 88rpx;
+  padding: 0 32rpx;
+  border: 2rpx solid #E8ECF0;
+  border-radius: 48rpx;
+  font-size: 28rpx;
+  color: #1E2F3E;
+  box-sizing: border-box;
+  background: #F9F9FB;
+  transition: border-color 0.2s;
+}
+
+/* 输入框聚焦时：边框变主色绿 */
+.input:focus {
+  border-color: #2D6A4F;
+  background: #fff;
+}
+
+/* ===== 头像选择按钮 ===== */
+.avatar-btn {
+  width: 144rpx;
+  height: 144rpx;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #f0f4f0;
+  border: 2rpx dashed #52B788;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* 头像按钮点击缩放效果 */
+.avatar-btn:active {
+  transform: scale(0.97);
+}
+
+/* 已选的头像图片 */
+.avatar-img {
+  width: 144rpx;
+  height: 144rpx;
+  border-radius: 50%;
+}
+
+/* 未选头像时的占位 SVG 图标 */
+.avatar-placeholder {
+  width: 80rpx;
+  height: 80rpx;
+}
+
+/* ===== 角色三卡片选择 ===== */
+.role-group {
+  display: flex;
+  gap: 16rpx;
+}
+
+/* 单个角色卡片 */
+.role-card {
+  flex: 1;
+  padding: 24rpx 12rpx;
+  border: 2rpx solid #E8ECF0;
+  border-radius: 24rpx;
+  text-align: center;
+  background: #F9F9FB;
+  transition: all 0.2s;
+}
+
+/* 卡片点击缩放动效 */
+.role-card:active {
+  transform: scale(0.97);
+}
+
+/* 被选中的角色卡片：绿色边框 + 浅绿背景 */
+.role-active {
+  border-color: #2D6A4F;
+  background: #E8F5E9;
+}
+
+/* 角色卡片中的图标 */
+.role-icon {
+  width: 64rpx;
+  height: 64rpx;
+  display: block;
+  margin: 0 auto 8rpx;
+}
+
+/* 角色名称 */
+.role-name {
+  display: block;
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #1E2F3E;
+  margin-bottom: 4rpx;
+}
+
+/* 角色描述文字 */
+.role-desc {
+  display: block;
+  font-size: 20rpx;
+  color: #8E9AAB;
+  line-height: 1.4;
+}
+
+/* ===== 确认信息卡片（步骤2） ===== */
+.confirm-card {
+  display: flex;
+  align-items: center;
+  gap: 32rpx;
+  padding: 32rpx;
+  background: #F9F9FB;
+  border-radius: 24rpx;
+  margin-bottom: 40rpx;
+}
+
+.confirm-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.confirm-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.confirm-name {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #1E2F3E;
+}
+
+.confirm-phone {
+  font-size: 24rpx;
+  color: #8E9AAB;
+}
+
+.confirm-role-tag {
+  display: inline-block;
+  padding: 6rpx 20rpx;
+  background: #E8F5E9;
+  color: #2D6A4F;
+  font-size: 22rpx;
+  font-weight: 600;
+  border-radius: 20rpx;
+  align-self: flex-start;
+}
+
+/* ===== 按钮样式 ===== */
+
+/* 主按钮：深绿渐变 + 胶囊圆角 */
+.btn-primary {
+  width: 100%;
+  height: 96rpx;
+  line-height: 96rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2D6A4F, #40916C);
+  border-radius: 100rpx;
+  margin-top: 16rpx;
+}
+
+/* 按钮点击动效：透明度降低 + 轻微缩小 */
+.btn-primary:active {
+  opacity: 0.8;
+  transform: scale(0.97);
+}
+
+/* 按钮禁用态：灰色不可点击 */
+.btn-disabled {
+  opacity: 0.4;
+  transform: none;
+}
+
+/* 覆盖小程序 button[disabled] 默认样式 */
+button[disabled].btn-disabled {
+  opacity: 0.4;
+}
+
+/* 返回按钮：文字按钮，无背景 */
+.btn-back {
+  width: 100%;
+  height: 80rpx;
+  line-height: 80rpx;
+  font-size: 28rpx;
+  color: #8E9AAB;
+  background: transparent;
+  border: none;
+  margin-top: 16rpx;
+}
+
+.btn-back:active {
+  color: #4A5B6E;
+}

@@ -1,0 +1,30 @@
+<!-- ===========================================================
+     送气工管理页 - 企业视角
+     上方为添加送气工表单，下方为送气工列表
+     =========================================================== -->
+
+<view class="page">
+  <!-- 添加送气工表单区域 -->
+  <view class="add-area">
+    <input class="add-input" placeholder="输入送气工姓名" bindinput="onNameInput" value="{{name}}" />
+    <input class="add-input" type="number" placeholder="输入手机号" bindinput="onPhoneInput" maxlength="11" value="{{phone}}" />
+    <button class="add-btn" bindtap="handleAdd">添加</button>
+  </view>
+
+  <!-- wx:for 遍历 workers 送气工列表 -->
+  <view class="worker-card" wx:for="{{workers}}" wx:key="id">
+    <!-- 圆形头像占位：取名字的第一个字 -->
+    <view class="worker-avatar">{{item.name[0]}}</view>
+    <view class="worker-info">
+      <text class="worker-name">{{item.name}}</text>
+      <text class="worker-phone">{{item.phone}}</text>
+    </view>
+    <!-- 删除按钮：data-id 传递送气工 ID -->
+    <text class="del-btn" data-id="{{item.id}}" bindtap="handleDelete">删除</text>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty" wx:if="{{workers.length === 0}}">
+    <text class="empty-text">暂无送气工</text>
+  </view>
+</view>

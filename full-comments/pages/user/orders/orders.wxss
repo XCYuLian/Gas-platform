@@ -1,0 +1,11 @@
+.page { padding: 32rpx; background: #F9F9FB; min-height: 100vh; box-sizing: border-box; }
+.order-card { background: rgba(255,255,255,0.85); border-radius: 32rpx; padding: 32rpx; margin-bottom: 20rpx; box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.05); }
+.order-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16rpx; }
+.order-id { font-size: 26rpx; font-weight: 700; color: #1E2F3E; }
+.order-body { display: flex; flex-direction: column; gap: 10rpx; font-size: 24rpx; color: #4A5B6E; }
+.tag-green { padding: 6rpx 20rpx; background: #E8F5E9; color: #2D6A4F; font-size: 22rpx; font-weight: 600; border-radius: 100rpx; }
+.tag-blue { padding: 6rpx 20rpx; background: #E3F2FD; color: #1D3557; font-size: 22rpx; font-weight: 600; border-radius: 100rpx; }
+.tag-orange { padding: 6rpx 20rpx; background: #FFF3E0; color: #E76F51; font-size: 22rpx; font-weight: 600; border-radius: 100rpx; }
+.empty { text-align: center; padding: 120rpx 0; }
+.empty-icon { width: 120rpx; height: 120rpx; display: block; margin: 0 auto 20rpx; }
+.empty-text { font-size: 28rpx; color: #8E9AAB; }

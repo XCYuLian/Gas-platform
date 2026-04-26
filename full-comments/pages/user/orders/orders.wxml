@@ -1,0 +1,32 @@
+<!-- ===========================================================
+     我的订单页 - 用户视角
+     展示当前用户的所有订单，按时间倒序排列
+     =========================================================== -->
+
+<view class="page">
+  <!-- wx:for 遍历 orders 数组 -->
+  <view class="order-card" wx:for="{{orders}}" wx:key="id">
+    <!-- 订单头部：编号 + 状态标签 -->
+    <view class="order-header">
+      <text class="order-id">{{item.id}}</text>
+      <!-- 三目嵌套：已完成→绿，配送中→蓝，待接单→橙 -->
+      <text class="tag-{{item.status === '已完成' ? 'green' : (item.status === '配送中' ? 'blue' : 'orange')}}">{{item.status}}</text>
+    </view>
+    <!-- 订单详情：地址、气瓶编号、时间、配送员、完成时间 -->
+    <view class="order-body">
+      <text>送气地址：{{item.address}}</text>
+      <text>气瓶编号：{{item.cylinderCode}}</text>
+      <text>下单时间：{{item.createTime}}</text>
+      <!-- wx:if 条件渲染，有配送员时才显示 -->
+      <text wx:if="{{item.workerName}}">配送员：{{item.workerName}}</text>
+      <!-- 已完成时显示完成时间 -->
+      <text wx:if="{{item.completeTime}}">完成时间：{{item.completeTime}}</text>
+    </view>
+  </view>
+
+  <!-- 空状态：使用 SVG 图片 + 提示文字 -->
+  <view class="empty" wx:if="{{orders.length === 0}}">
+    <image class="empty-icon" src="/images/empty_state.svg" mode="aspectFit"></image>
+    <text class="empty-text">暂无订单</text>
+  </view>
+</view>

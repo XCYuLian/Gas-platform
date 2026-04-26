@@ -1,0 +1,14 @@
+.page { padding: 32rpx; background: #F9F9FB; min-height: 100vh; box-sizing: border-box; }
+.card { background: rgba(255,255,255,0.85); border-radius: 32rpx; padding: 40rpx 36rpx; box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.05); }
+.card-title { font-size: 28rpx; font-weight: 700; color: #1E2F3E; margin-bottom: 20rpx; }
+.info-row { display: flex; justify-content: space-between; padding: 14rpx 0; font-size: 26rpx; }
+.info-label { color: #8E9AAB; }
+.info-value { color: #1E2F3E; font-weight: 500; }
+.status-tag { display: inline-block; padding: 8rpx 24rpx; font-size: 26rpx; font-weight: 600; border-radius: 100rpx; }
+.status-pending { background: #FFF3E0; color: #E76F51; }
+.status-delivering { background: #E3F2FD; color: #1D3557; }
+.status-done { background: #E8F5E9; color: #2D6A4F; }
+.btn-group { display: flex; flex-direction: column; gap: 16rpx; margin-top: 24rpx; }
+.btn-accept { width: 100%; height: 88rpx; line-height: 88rpx; background: linear-gradient(135deg, #2D6A4F, #40916C); color: #fff; font-size: 30rpx; font-weight: 700; border-radius: 100rpx; }
+.btn-deliver { width: 100%; height: 88rpx; line-height: 88rpx; background: linear-gradient(135deg, #F4A261, #E76F51); color: #fff; font-size: 30rpx; font-weight: 700; border-radius: 100rpx; }
+.btn-complete { width: 100%; height: 88rpx; line-height: 88rpx; background: linear-gradient(135deg, #52B788, #2D6A4F); color: #fff; font-size: 30rpx; font-weight: 700; border-radius: 100rpx; }
