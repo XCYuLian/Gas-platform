@@ -1,0 +1,22 @@
+<view class="page">
+  <view class="tabs">
+    <text class="tab {{filter === '全部' ? 'tab-active' : ''}}" data-filter="全部" bindtap="setFilter">全部</text>
+    <text class="tab {{filter === '待接单' ? 'tab-active' : ''}}" data-filter="待接单" bindtap="setFilter">待接单</text>
+    <text class="tab {{filter === '配送中' ? 'tab-active' : ''}}" data-filter="配送中" bindtap="setFilter">配送中</text>
+    <text class="tab {{filter === '已完成' ? 'tab-active' : ''}}" data-filter="已完成" bindtap="setFilter">已完成</text>
+  </view>
+
+  <view class="order-card" wx:for="{{filteredOrders}}" wx:key="id">
+    <view class="order-header">
+      <text class="order-id">{{item.id}}</text>
+      <text class="tag-{{item.status === '已完成' ? 'green' : (item.status === '配送中' ? 'blue' : 'orange')}}">{{item.status}}</text>
+    </view>
+    <text class="order-info">{{item.userName}} · {{item.address}}</text>
+    <text class="order-time">{{item.cylinderCode}} · {{item.createTime}}</text>
+    <text class="order-worker" wx:if="{{item.workerName}}">配送员：{{item.workerName}}</text>
+  </view>
+
+  <view class="empty" wx:if="{{filteredOrders.length === 0}}">
+    <text class="empty-text">暂无订单</text>
+  </view>
+</view>

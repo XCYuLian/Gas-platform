@@ -1,0 +1,13 @@
+<view class="page">
+  <view class="card" wx:if="{{cylinder}}">
+    <view class="header-row">
+      <text class="code">{{cylinder.code}}</text>
+      <text class="tag-{{cylinder.status === '正常' ? 'green' : 'red'}}">{{cylinder.status}}</text>
+    </view>
+
+    <view class="info-row"><text class="label">用户</text><text class="value">{{cylinder.ownerName}}</text></view>
+    <view class="info-row"><text class="label">地址</text><text class="value">{{cylinder.address}}</text></view>
+    <view class="info-row"><text class="label">有效期</text><text class="value">{{cylinder.expireDate}}</text></view>
+    <view class="info-row"><text class="label">上次安检</text><text class="value">{{cylinder.lastCheck}}</text></view>
+  </view>
+</view>

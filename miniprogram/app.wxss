@@ -1,0 +1,7 @@
+/* ===== 全局设计系统 ===== */
+page {
+  background-color: #F9F9FB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  color: #1E2F3E;
+  font-size: 30rpx;
+}

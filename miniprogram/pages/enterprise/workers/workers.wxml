@@ -1,0 +1,20 @@
+<view class="page">
+  <view class="add-area">
+    <input class="add-input" placeholder="输入送气工姓名" bindinput="onNameInput" />
+    <input class="add-input" type="number" placeholder="输入手机号" bindinput="onPhoneInput" maxlength="11" />
+    <button class="add-btn" bindtap="handleAdd">添加</button>
+  </view>
+
+  <view class="worker-card" wx:for="{{workers}}" wx:key="id">
+    <view class="worker-avatar">{{item.name[0]}}</view>
+    <view class="worker-info">
+      <text class="worker-name">{{item.name}}</text>
+      <text class="worker-phone">{{item.phone}}</text>
+    </view>
+    <text class="del-btn" data-id="{{item.id}}" bindtap="handleDelete">删除</text>
+  </view>
+
+  <view class="empty" wx:if="{{workers.length === 0}}">
+    <text class="empty-text">暂无送气工</text>
+  </view>
+</view>

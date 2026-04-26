@@ -1,0 +1,15 @@
+.page { padding: 32rpx; background: #F9F9FB; min-height: 100vh; box-sizing: border-box; }
+.tabs { display: flex; gap: 12rpx; margin-bottom: 24rpx; background: rgba(255,255,255,0.85); padding: 12rpx; border-radius: 100rpx; box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.04); }
+.tab { flex: 1; text-align: center; padding: 14rpx 0; font-size: 24rpx; color: #4A5B6E; border-radius: 100rpx; }
+.tab-active { background: #2D6A4F; color: #fff; font-weight: 600; }
+.order-card { background: rgba(255,255,255,0.85); border-radius: 32rpx; padding: 28rpx 32rpx; margin-bottom: 16rpx; box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.05); }
+.order-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12rpx; }
+.order-id { font-size: 26rpx; font-weight: 700; color: #1E2F3E; }
+.order-info { display: block; font-size: 24rpx; color: #4A5B6E; margin-bottom: 4rpx; }
+.order-time { display: block; font-size: 22rpx; color: #8E9AAB; }
+.order-worker { display: block; font-size: 22rpx; color: #1D3557; margin-top: 4rpx; }
+.tag-green { padding: 6rpx 20rpx; background: #E8F5E9; color: #2D6A4F; font-size: 22rpx; font-weight: 600; border-radius: 100rpx; }
+.tag-blue { padding: 6rpx 20rpx; background: #E3F2FD; color: #1D3557; font-size: 22rpx; font-weight: 600; border-radius: 100rpx; }
+.tag-orange { padding: 6rpx 20rpx; background: #FFF3E0; color: #E76F51; font-size: 22rpx; font-weight: 600; border-radius: 100rpx; }
+.empty { text-align: center; padding: 120rpx 0; }
+.empty-text { font-size: 28rpx; color: #8E9AAB; }

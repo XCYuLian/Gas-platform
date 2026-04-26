@@ -1,0 +1,17 @@
+<view class="page">
+  <view class="toolbar">
+    <button class="btn-add" disabled="true"> 添加气瓶（开发中）</button>
+  </view>
+
+  <view class="card" wx:for="{{cylinders}}" wx:key="code">
+    <view class="row">
+      <text class="code">{{item.code}}</text>
+      <text class="tag-{{item.status === '正常' ? 'green' : 'red'}}">{{item.status}}</text>
+    </view>
+    <text class="info">{{item.ownerName}} · {{item.expireDate}}</text>
+  </view>
+
+  <view class="empty" wx:if="{{cylinders.length === 0}}">
+    <text class="empty-text">暂无气瓶数据</text>
+  </view>
+</view>

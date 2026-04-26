@@ -1,0 +1,22 @@
+<view class="page">
+  <view class="card">
+    <view class="card-title">订单信息</view>
+    <view class="info-row"><text class="info-label">订单编号</text><text class="info-value">{{order.id}}</text></view>
+    <view class="info-row"><text class="info-label">当前状态</text><text class="status-tag status-{{orderStatusClass}}">{{order.status}}</text></view>
+    <view class="info-row"><text class="info-label">用户</text><text class="info-value">{{order.userName}}</text></view>
+    <view class="info-row"><text class="info-label">电话</text><text class="info-value">{{order.userPhone}}</text></view>
+    <view class="info-row"><text class="info-label">地址</text><text class="info-value" style="flex:1;text-align:right;">{{order.address}}</text></view>
+    <view class="info-row"><text class="info-label">气瓶</text><text class="info-value">{{order.cylinderCode}}</text></view>
+    <view class="info-row"><text class="info-label">下单时间</text><text class="info-value">{{order.createTime}}</text></view>
+    <view class="info-row" wx:if="{{order.completeTime}}"><text class="info-label">完成时间</text><text class="info-value">{{order.completeTime}}</text></view>
+  </view>
+
+  <view class="card" wx:if="{{userInfo && (order.status === '待接单' || order.status === '配送中')}}">
+    <view class="card-title">操作</view>
+    <view class="btn-group">
+      <button class="btn-accept" wx:if="{{order.status === '待接单'}}" bindtap="handleAccept">接单</button>
+      <button class="btn-deliver" wx:if="{{order.status === '配送中'}}" bindtap="handleDeliver">确认配送中</button>
+      <button class="btn-complete" wx:if="{{order.status === '配送中'}}" bindtap="handleComplete">确认送达</button>
+    </view>
+  </view>
+</view>

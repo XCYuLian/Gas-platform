@@ -1,0 +1,25 @@
+<view class="page">
+  <view class="card">
+    <view class="field">
+      <text class="label">选择气瓶</text>
+      <picker class="picker" mode="selector" range="{{cylinderNames}}" bindchange="onCylinderChange">
+        <view class="picker-value">{{selectedCylinder || '请选择气瓶'}}</view>
+      </picker>
+    </view>
+
+    <view class="field">
+      <text class="label">送气地址</text>
+      <input class="input" placeholder="请输入送气地址" bindinput="onAddressInput" value="{{address}}" />
+    </view>
+
+    <view class="field">
+      <text class="label">联系电话</text>
+      <input class="input" type="number" placeholder="请输入联系电话" bindinput="onPhoneInput" value="{{phone}}" maxlength="11" />
+    </view>
+
+    <button class="btn-primary" bindtap="handleSubmit" disabled="{{submitting}}">
+      <text wx:if="{{!submitting}}">提交订单</text>
+      <text wx:else>提交中...</text>
+    </button>
+  </view>
+</view>

@@ -1,0 +1,255 @@
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 60rpx 32rpx 60rpx;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #E8F5E9 0%, #F9F9FB 100%);
+}
+
+.card {
+  width: 100%;
+  max-width: 620rpx;
+  background-color: rgba(255,255,255,0.85);
+  border-radius: 40rpx;
+  padding: 60rpx 48rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.05);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 48rpx;
+}
+
+.logo {
+  width: 160rpx;
+  height: 160rpx;
+  display: block;
+  margin: 0 auto 20rpx;
+}
+
+.id { 
+  display: block;
+  font-size: 64rpx;
+  font-weight: 900;
+  color: #2D6A4F;
+  margin-bottom: 12rpx;
+  letter-spacing: 4rpx;
+}
+
+.title {
+  display: block;
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #1E2F3E;
+  margin-bottom: 8rpx;
+}
+
+.subtitle {
+  display: block;
+  font-size: 26rpx;
+  color: #8E9AAB;
+}
+
+/* ===== 表单项 ===== */
+.field {
+  margin-bottom: 36rpx;
+}
+
+.label {
+  display: block;
+  font-size: 26rpx;
+  color: #4A5B6E;
+  margin-bottom: 14rpx;
+  font-weight: 500;
+}
+
+.input {
+  width: 100%;
+  height: 88rpx;
+  padding: 0 32rpx;
+  border: 2rpx solid #E8ECF0;
+  border-radius: 48rpx;
+  font-size: 28rpx;
+  color: #1E2F3E;
+  box-sizing: border-box;
+  background: #F9F9FB;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  border-color: #2D6A4F;
+  background: #fff;
+}
+
+/* ===== 头像 ===== */
+.avatar-btn {
+  width: 144rpx !important;
+  height: 144rpx !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #f0f4f0;
+  border: 2rpx dashed #52B788;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.avatar-btn:active {
+  transform: scale(0.97);
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.avatar-placeholder {
+  width: 120rpx;
+  height: 120rpx;
+}
+
+/* ===== 角色选择 ===== */
+.role-group {
+  display: flex;
+  gap: 16rpx;
+}
+
+.role-card {
+  flex: 1;
+  padding: 24rpx 12rpx;
+  border: 2rpx solid #E8ECF0;
+  border-radius: 24rpx;
+  text-align: center;
+  background: #F9F9FB;
+  transition: all 0.2s;
+}
+
+.role-card:active {
+  transform: scale(0.97);
+}
+
+.role-active {
+  border-color: #2D6A4F;
+  background: #E8F5E9;
+}
+
+.role-icon {
+  width: 64rpx;
+  height: 64rpx;
+  display: block;
+  margin: 0 auto 8rpx;
+}
+
+.role-name {
+  display: block;
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #1E2F3E;
+  margin-bottom: 4rpx;
+}
+
+.role-desc {
+  display: block;
+  font-size: 20rpx;
+  color: #8E9AAB;
+  line-height: 1.4;
+}
+
+/* ===== 确认卡片 ===== */
+.confirm-card {
+  display: flex;
+  align-items: center;
+  gap: 32rpx;
+  padding: 32rpx;
+  background: #F9F9FB;
+  border-radius: 24rpx;
+  margin-bottom: 40rpx;
+}
+
+.confirm-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.confirm-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.confirm-name {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #1E2F3E;
+}
+
+.confirm-phone {
+  font-size: 24rpx;
+  color: #8E9AAB;
+}
+
+.confirm-role-tag {
+  display: inline-block;
+  padding: 6rpx 20rpx;
+  background: #E8F5E9;
+  color: #2D6A4F;
+  font-size: 22rpx;
+  font-weight: 600;
+  border-radius: 20rpx;
+  align-self: flex-start;
+}
+
+/* ===== 按钮 ===== */
+.btn-primary {
+  width: 100%;
+  height: 96rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2D6A4F, #40916C);
+  border-radius: 100rpx;
+  margin-top: 16rpx;
+  border: none;
+}
+
+.btn-primary:active {
+  opacity: 0.8;
+  transform: scale(0.97);
+}
+
+.btn-disabled {
+  opacity: 0.4;
+  transform: none;
+}
+
+button[disabled].btn-disabled {
+  opacity: 0.4;
+}
+
+.btn-back {
+  width: 100%;
+  height: 80rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28rpx;
+  color: #8E9AAB;
+  background: transparent;
+  border: none;
+  margin-top: 16rpx;
+}
+
+.btn-back:active {
+  color: #4A5B6E;
+}
