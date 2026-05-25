@@ -19,14 +19,14 @@
 
 .header {
   text-align: center;
-  margin-bottom: 48rpx;
+  margin-bottom: 0;
 }
 
 .logo {
-  width: 160rpx;
-  height: 160rpx;
+  width: 300rpx;  
+  height: 300rpx;  
   display: block;
-  margin: 0 auto 20rpx;
+  margin: 0 auto -30rpx;
 }
 
 .id { 
@@ -35,6 +35,7 @@
   font-weight: 900;
   color: #2D6A4F;
   margin-bottom: 12rpx;
+  margin-top: -40rpx;
   letter-spacing: 4rpx;
 }
 
@@ -52,7 +53,7 @@
   color: #8E9AAB;
 }
 
-/* ===== 表单项 ===== */
+/*表单项 */
 .field {
   margin-bottom: 36rpx;
 }
@@ -83,7 +84,7 @@
   background: #fff;
 }
 
-/* ===== 头像 ===== */
+/*头像 */
 .avatar-btn {
   width: 144rpx !important;
   height: 144rpx !important;
@@ -114,7 +115,7 @@
   height: 120rpx;
 }
 
-/* ===== 角色选择 ===== */
+/*角色选择 */
 .role-group {
   display: flex;
   gap: 16rpx;
@@ -161,7 +162,7 @@
   line-height: 1.4;
 }
 
-/* ===== 确认卡片 ===== */
+/*确认卡片 */
 .confirm-card {
   display: flex;
   align-items: center;
@@ -207,7 +208,7 @@
   align-self: flex-start;
 }
 
-/* ===== 按钮 ===== */
+/*按钮 */
 .btn-primary {
   width: 100%;
   height: 96rpx;

@@ -142,8 +142,8 @@ Page({
       if (cylinders[i].expireDate < today) expiredCount++
       if (cylinders[i].lastCheck < oneYearAgo) uncheckCount++
     }
-    if (expiredCount > 0) warnings.push('⚠️ ' + expiredCount + ' 个气瓶已过期')
-    if (uncheckCount > 0) warnings.push('⚠️ ' + uncheckCount + ' 个气瓶长期未安检')
+    if (expiredCount > 0) warnings.push(expiredCount + ' 个气瓶已过期')
+    if (uncheckCount > 0) warnings.push(uncheckCount + ' 个气瓶长期未安检')
     return warnings
   },
 

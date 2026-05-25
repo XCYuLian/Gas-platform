@@ -3,7 +3,7 @@
   background: #F9F9FB;
 }
 
-/* ===== 顶部用户栏（毛玻璃） ===== */
+/*顶部用户栏（毛玻璃） */
 .top-bar {
   display: flex;
   justify-content: space-between;
@@ -59,7 +59,7 @@
   transform: scale(0.97);
 }
 
-/* ===== 预警条 ===== */
+/*预警条 */
 .warning-bar {
   margin: 24rpx 32rpx;
   padding: 24rpx 28rpx;
@@ -76,7 +76,7 @@
   line-height: 1.6;
 }
 
-/* ===== 内容区域 ===== */
+/*内容区域 */
 .content {
   padding: 0 32rpx 40rpx;
 }
@@ -88,7 +88,7 @@
   margin: 32rpx 0 24rpx;
 }
 
-/* ===== 统计卡片 ===== */
+/*统计卡片 */
 .stat-row {
   display: flex;
   gap: 16rpx;
@@ -126,7 +126,7 @@
 .stat-blue { background: linear-gradient(135deg, #457B9D, #1D3557); }
 .stat-orange { background: linear-gradient(135deg, #F4A261, #E76F51); }
 
-/* ===== 菜单卡片（毛玻璃效果） ===== */
+/*菜单卡片（毛玻璃效果） */
 .menu-card {
   display: flex;
   justify-content: space-between;
@@ -193,7 +193,7 @@
   color: #8E9AAB;
 }
 
-/* ===== 标签 ===== */
+/*标签 */
 .tag-green {
   padding: 8rpx 20rpx;
   background: #E8F5E9;
@@ -234,7 +234,7 @@
   flex-shrink: 0;
 }
 
-/* ===== 空状态 ===== */
+/*空状态 */
 .empty-state {
   text-align: center;
   padding: 80rpx 0;

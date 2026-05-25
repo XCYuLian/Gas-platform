@@ -1,4 +1,4 @@
-/* ===== 全局设计系统 ===== */
+/* 全局样式 */
 page {
   background-color: #F9F9FB;
   font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;

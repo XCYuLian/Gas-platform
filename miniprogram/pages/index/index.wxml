@@ -15,7 +15,7 @@
     <text class="warning-text" wx:for="{{userWarnings}}" wx:key="*this">{{item}}</text>
   </view>
 
-  <!-- ===== 用户视角 ===== -->
+  <!--用户视角 -->
   <view class="content" wx:if="{{role === 'user'}}">
     <view class="section-title">我的气瓶</view>
     <view class="stat-row">
@@ -50,7 +50,7 @@
     </view>
   </view>
 
-  <!-- ===== 企业视角 ===== -->
+  <!--企业视角 -->
   <view class="content" wx:if="{{role === 'enterprise'}}">
     <view class="section-title">数据概览</view>
     <view class="stat-row">
@@ -83,7 +83,7 @@
     </view>
   </view>
 
-  <!-- ===== 送气工视角 ===== -->
+  <!--送气工视角 -->
   <view class="content" wx:if="{{role === 'worker'}}">
     <view class="section-title">我的任务</view>
     <view class="stat-row">
